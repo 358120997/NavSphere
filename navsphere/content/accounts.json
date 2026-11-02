@@ -1,3 +1,13 @@
 {
-  "users": []
+  "users": [
+    {
+      "id": "test126",
+      "username": "test126",
+      "passwordHash": "fa8edf3bca8aa329add6e75a4eb9d902ae4ef5d66aa8f3b7a426132ed2ef03ae",
+      "salt": "17caca5266ac964cd5f264e51d917579",
+      "name": "xmm",
+      "email": "test@126.com",
+      "createdAt": "2026-11-02T14:33:23.588Z"
+    }
+  ]
 }
