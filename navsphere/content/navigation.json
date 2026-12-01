@@ -470,6 +470,14 @@
           "enabled": true
         },
         {
+          "id": "site_1796096592008_6a81ntv",
+          "title": "Quest助手 - 全能的Quest管理平台",
+          "href": "https://quest.vrzwk.com/",
+          "description": "Quest助手精选 Quest、SteamVR 和 PCVR 中文游戏资源，提供持续更新的版本信息、安装教程与免费下载服务。",
+          "icon": "https://quest.vrzwk.com/favicon.png",
+          "enabled": true
+        },
+        {
           "id": "site_1781249717993_bdt7di8",
           "title": "金手指psdb.cn",
           "href": "https://psdb.cn/",
@@ -483,14 +491,6 @@
           "href": "http://129.28.122.23:8696/",
           "description": "",
           "icon": "http://129.28.122.23:8696/favicon.ico",
-          "enabled": true
-        },
-        {
-          "id": "site_1796096592008_6a81ntv",
-          "title": "Quest助手 - 全能的Quest管理平台",
-          "href": "https://quest.vrzwk.com/",
-          "description": "Quest助手精选 Quest、SteamVR 和 PCVR 中文游戏资源，提供持续更新的版本信息、安装教程与免费下载服务。",
-          "icon": "https://quest.vrzwk.com/favicon.png",
           "enabled": true
         }
       ],
