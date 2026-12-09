@@ -108,6 +108,14 @@
           "description": "Kitty Network delivers blazing-fast connectivity across the globe — without the premium price tag. 30+ worldwide nodes, no speed limits, unlimited devices.",
           "icon": "https://kitty.fo/favicon.svg",
           "enabled": true
+        },
+        {
+          "id": "site_1796779237019_r3zyvqi",
+          "title": "Alist",
+          "href": "https://alist.guojubb.top/",
+          "description": "",
+          "icon": "https://res.oplist.org/logo/logo.png",
+          "enabled": true
         }
       ],
       "subCategories": [],
